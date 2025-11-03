@@ -1,0 +1,93 @@
+1 46,5670437 26,9145748 Bacau Judetul Bacau
+2 46,2647012 26,782587 Onești judetul Bacau
+3 46,4697857 26,4884629 Moinești judetul Bacau
+4 46,4234767 26,4258031 Comănești judetul Bacau
+5 46,7222928 26,7001493 Buhuși judetul Bacau
+6 46,3682578 26,4614765 Dărmănești judetul Bacau
+7 46,2777066 26,6181847 Târgu Ocna judetul Bacau
+8 46,2114553 26,4409485 Slănic Moldova judetul Bacau
+9 46,4809937 26,2295318 Agăș judetul Bacau
+10 46,5301384 26,5985167 Ardeoani judetul Bacau
+11 46,4399466 26,400959 Asău judetul Bacau
+12 46,6380084 26,5550982 Balcani judetul Bacau
+13 46,7118791 26,8652089 Berești-Bistrița judetul Bacau
+14 46,4696179 26,677676 Berești-Tazlău judetul Bacau
+15 46,4101122 26,649943 Berzunți judetul Bacau
+16 46,3330631 26,7078961 Bârsănești judetul Bacau
+17 46,6781021 26,695262 Blăgești judetul Bacau
+18 46,2102335 26,6822749 Bogdănești judetul Bacau
+19 46,5172068 26,1870668 Brusturoasa judetul Bacau
+20 46,2007953 26,7861585 Buciumi judetul Bacau
+21 46,5664187 27,0183848 Buhoci judetul Bacau
+22 46,2058144 26,7458419 Cașin judetul Bacau
+23 46,1863848 26,9244248 Căiuți judetul Bacau
+24 46,400833 26,073889 Cleja judetul Bacau
+25 46,5813717 27,3001581 Colonești judetul Bacau
+26 46,2882414 27,1613315 Corbasca judetul Bacau
+27 46,1462918 26,9911637 Coțofănești judetul Bacau
+28 46,7376775 26,9941937 Dămienești judetul Bacau
+29 46,3024407 27,2969219 Dealu Morii judetul Bacau
+30 46,3227827 26,5252663 Dofteana judetul Bacau
+31 46,4365214 26,8986154 Faraoani judetul Bacau
+32 46,5358715 27,1944239 Filipeni judetul Bacau
+33 46,7425189 26,8879447 Filipești judetul Bacau
+34 46,3295421 27,2267503 Găiceana judetul Bacau
+35 46,583333 26,066667 Ghimeș-Făget judetul Bacau
+36 46,2833 26,6333 Gioseni judetul Bacau
+37 46,6604217 26,806779 Gârleni judetul Bacau
+38 46,2441908 27,3974635 Glăvănești judetul Bacau
+39 46,2664154 26,8318788 Gura Văii judetul Bacau
+40 46,3595705 26,7408238 Helegiu judetul Bacau
+41 46,6322982 26,8513793 Hemeiuș judetul Bacau
+42 46,4369288 27,0698744 Horgești judetul Bacau
+43 46,2531999 27,2450613 Huruiești judetul Bacau
+44 46,6529473 26,8723311 Itești judetul Bacau
+45 46,585847 27,2196509 Izvoru Berheciului judetul Bacau
+46 46,5499206 26,9514343 Letea Veche judetul Bacau
+47 46,716141 27,2413942 Lipova judetul Bacau
+48 46,4096579 26,7416427 Livezi judetul Bacau
+49 46,5319397 26,8434864 Luizi-Călugăra judetul Bacau
+50 46,5183632 26,526644 Măgirești judetul Bacau
+51 46,5601821 26,8700466 Măgura judetul Bacau
+52 46,1504993 26,6901101 Mănăstirea Cașin judetul Bacau
+53 46,5836218 26,8541963 Mărgineni judetul Bacau
+54 46,3301437 27,3872868 Motoșeni judetul Bacau
+55 46,7074419 26,9801321 Negri judetul Bacau
+56 46,4797792 26,9217663 Nicolae Bălcescu judetul Bacau
+57 46,6804955 27,1520597 Odobești judetul Bacau
+58 46,2037182 26,6263162 Oituz judetul Bacau
+59 46,4734215 27,255858 Oncești judetul Bacau
+60 46,282463 26,9870163 Orbeni judetul Bacau
+61 46,529218 26,143358 Palanca judetul Bacau
+62 46,3102484 26,9841995 Parava judetul Bacau
+63 46,4837545 27,1094842 Parincea judetul Bacau
+64 46,2167 27,0667 Pâncești judetul Bacau
+65 46,2579347 26,6560483 Pârgărești judetul Bacau
+66 46,590341 26,6111816 Pârjol judetul Bacau
+67 46,6806445 27,217439 Plopana judetul Bacau
+68 46,2013534 27,388525 Podu Turcului judetul Bacau
+69 46,4698061 26,5298216 Poduri judetul Bacau
+70 46,6516551 26,9798269 Prăjești judetul Bacau
+71 46,7029067 26,741141 Racova judetul Bacau
+72 46,3375805 26,9933688 Răcăciuni judetul Bacau
+73 46,4453128 27,3799069 Răchitoasa judetul Bacau
+74 46,723247 27,0865905 Roșiori judetul Bacau
+75 46,2070485 27,1009162 Sascut judetul Bacau
+76 46,4496958 26,7364153 Sănduleni judetul Bacau
+77 46,5031154 26,8704878 Sărata judetul Bacau
+78 46,6116331 26,9432296 Săucești judetul Bacau
+79 46,5507641 26,6607348 Scorțeni judetul Bacau
+80 46,6424707 27,1025277 Secuieni judetul Bacau
+81 46,5486598 26,5269051 Solonț judetul Bacau
+82 46,4292536 27,3066471 Stănișești judetul Bacau
+83 46,5330982 26,7156622 Strugari judetul Bacau
+84 46,2067596 26,8541454 Ștefan cel Mare judetul Bacau
+85 46,4921974 27,0053162 Tamași judetul Bacau
+86 46,2168036 27,2086141 Tătărăști judetul Bacau
+87 46,263457 26,6801602 Târgu Trotuș judetul Bacau
+88 46,6267259 27,0318867 Traian judetul Bacau
+89 46,5243742 27,11273 Ungureni judetul Bacau
+90 46,1326734 27,0848956 Urechești judetul Bacau
+91 46,2436795 27,0532864 Valea Seacă judetul Bacau
+92 46,4022048 27,2734674 Vultureni judetul Bacau
+93 46,5532769 26,4642197 Zemeș judetul Bacau
